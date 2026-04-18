@@ -1,0 +1,16 @@
+- `[/]` **Phase 1: CSV Data Export (FR-21)**
+    - `[ ]` Backend: Implement `reportService.getExportData()`
+    - `[ ]` Backend: Implement `reportController.exportCSV()`
+    - `[ ]` Backend: Register `GET /api/reports/export` route
+    - `[ ]` Frontend: Wire up "Export Data" in `Reports.jsx`
+- `[ ]` **Phase 2: Automated Room Status (FR-07)**
+    - `[ ]` Backend: Implement `syncRoomStatuses()` in `RoomService`
+    - `[ ]` Backend: Trigger sync on room list/detail fetch
+- `[ ]` **Phase 3: Audit Traceability Standardization**
+    - `[ ]` Backend: Standardize `RoomController` context passing
+    - `[ ]` Backend: Standardize `BookingController` context passing
+    - `[ ]` Backend: Verify `logAuditEvent` calls in all relevant services
+- `[ ]` **Phase 4: Verification**
+    - `[ ]` Verify CSV export functionality
+    - `[ ]` Verify real-time room status flipping
+    - `[ ]` Verify IP/UserId presence in Audit Logs
